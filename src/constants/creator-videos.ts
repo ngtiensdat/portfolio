@@ -10,12 +10,6 @@ export interface CreatorVideo {
 
 export const CREATOR_VIDEOS: CreatorVideo[] = [
   {
-    title: "What the Tuner Heard · Tập 1",
-    format: "Drama, ảnh AI, thoại tiếng Anh",
-    image: "/creator/videos/drama-tap-01.jpg",
-    url: "",
-  },
-  {
     title: "Cuộc gọi từ 10 năm sau",
     format: "Hoạt hình vẽ tay",
     image: "/creator/videos/cuoc-goi.jpg",
