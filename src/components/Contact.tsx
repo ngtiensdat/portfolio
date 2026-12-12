@@ -18,7 +18,7 @@ import { GithubIcon, FacebookIcon } from "./Icons";
 import THEME from "@/config/theme";
 import { FlipAvatar } from "./effects/FlipAvatar";
 
-export default function Contact() {
+export default function Contact({ index = "06" }: { index?: string }) {
   const { personal } = portfolioData;
   const [copiedItem, setCopiedItem] = useState<string | null>(null);
 
@@ -38,7 +38,7 @@ export default function Contact() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 border-b border-slate-200/80 dark:border-slate-800/80 pb-6 max-w-6xl mx-auto">
           <div>
             <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2.5">
-              <span>06</span>
+              <span>{index}</span>
               <span className="text-slate-400 dark:text-slate-600">{"//"}</span>
               <span>Kênh liên hệ trực tiếp</span>
             </div>
