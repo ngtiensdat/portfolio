@@ -15,7 +15,7 @@ export default function CVPage() {
     <div className="min-h-screen bg-slate-100 dark:bg-slate-900 py-8 px-4 sm:px-6 print:bg-white print:p-0 relative">
       {/* Floating Always-Visible Back Button on the Left */}
       <Link
-        href="/"
+        href="/dev"
         aria-label="Quay lại trang chủ"
         className="fixed bottom-6 left-6 z-40 print:hidden inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-300 dark:border-emerald-500/40 shadow-xl shadow-slate-900/10 dark:shadow-emerald-950/40 hover:border-emerald-500 hover:scale-105 active:scale-95 transition-all group cursor-pointer"
       >
@@ -26,7 +26,7 @@ export default function CVPage() {
       {/* Top Action Bar (Hidden when printing) */}
       <div className="max-w-4xl mx-auto mb-6 flex items-center justify-between print:hidden">
         <Link
-          href="/"
+          href="/dev"
           className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-colors shadow-xs"
         >
           <ArrowLeft className="w-4 h-4" />

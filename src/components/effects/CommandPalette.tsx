@@ -136,7 +136,7 @@ export function CommandPalette() {
       category: "Điều hướng",
       icon: <User className="w-4 h-4 text-slate-400" />,
       perform: () => {
-        router.push("/#about");
+        router.push("/dev#about");
         setIsOpen(false);
       },
     },
@@ -146,7 +146,7 @@ export function CommandPalette() {
       category: "Điều hướng",
       icon: <Code2 className="w-4 h-4 text-slate-400" />,
       perform: () => {
-        router.push("/#projects");
+        router.push("/dev#projects");
         setIsOpen(false);
       },
     },
@@ -156,7 +156,7 @@ export function CommandPalette() {
       category: "Điều hướng",
       icon: <FileText className="w-4 h-4 text-emerald-400" />,
       perform: () => {
-        router.push("/#certificates");
+        router.push("/dev#certificates");
         setIsOpen(false);
       },
     },
