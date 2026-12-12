@@ -5,10 +5,8 @@ import Navbar from "@/components/Navbar";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import CreatorHero from "@/components/creator/CreatorHero";
-import CreatorAbout from "@/components/creator/CreatorAbout";
 import CreatorSkills from "@/components/creator/CreatorSkills";
-import CreatorCapabilities from "@/components/creator/CreatorCapabilities";
-import CreatorWorkflow from "@/components/creator/CreatorWorkflow";
+import CreatorVideos from "@/components/creator/CreatorVideos";
 import { InteractiveSpotlight } from "@/components/effects/InteractiveSpotlight";
 import { ScrollProgress } from "@/components/effects/ScrollProgress";
 
@@ -18,10 +16,8 @@ export const metadata: Metadata = {
 };
 
 const LINKS = [
-  { name: "Giới thiệu", href: "/creator#about" },
+  { name: "Video", href: "/creator#videos" },
   { name: "Kỹ năng", href: "/creator#skills" },
-  { name: "Năng lực", href: "/creator#capabilities" },
-  { name: "Quy trình", href: "/creator#workflow" },
   { name: "Liên hệ", href: "/creator#contact" },
 ];
 
@@ -32,11 +28,9 @@ export default function CreatorPage() {
       <InteractiveSpotlight />
       <Navbar links={LINKS} badge="Creator" home="/creator" showCv={false} />
       <CreatorHero />
-      <CreatorAbout />
+      <CreatorVideos />
       <CreatorSkills />
-      <CreatorCapabilities />
-      <CreatorWorkflow />
-      <Contact index="05" />
+      <Contact index="03" />
       <Footer title={CREATOR_PROFILE.title} />
     </main>
   );

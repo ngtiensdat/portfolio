@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckCircle, Clapperboard, ImageIcon, Scissors, Users } from "lucide-react";
+import { Clapperboard, ImageIcon, Scissors, Users } from "lucide-react";
 import { CREATOR_SKILLS } from "@/constants/creator";
 import { SectionHeading } from "../base/SectionHeading";
 import { TiltCard } from "../effects/TiltCard";
@@ -28,19 +28,13 @@ export default function CreatorSkills() {
                     <h3 className="text-lg font-bold text-slate-900 dark:text-white">{group.title}</h3>
                   </div>
 
-                  <ul className="space-y-3">
+                  <ul className="flex flex-wrap gap-2.5">
                     {group.skills.map((skill) => (
                       <li
                         key={skill.name}
-                        className="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-700/50 flex items-center justify-between gap-2"
+                        className="px-4 py-2 rounded-full text-sm font-semibold text-emerald-800 dark:text-emerald-200 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200/70 dark:border-emerald-800/60"
                       >
-                        <span className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200">
-                          <CheckCircle className="w-4 h-4 text-emerald-500 shrink-0" />
-                          {skill.name}
-                        </span>
-                        <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 border border-emerald-200/60 dark:border-emerald-800/60 shrink-0">
-                          {skill.level}
-                        </span>
+                        {skill.name}
                       </li>
                     ))}
                   </ul>
