@@ -1,17 +1,17 @@
 import type { SkillCategory } from "@/types/portfolio";
 
 export const CREATOR_PROFILE = {
-  title: "AI Video Creator · Phim ngắn drama",
+  title: "AI Video Creator · Video ngắn dọc",
   subtitle:
-    "Em theo đuổi mảng phim ngắn dọc bằng AI: biến kịch bản thành phân cảnh, tạo hình ảnh, soi lỗi và dựng thành tập phim.",
+    "Em làm video ngắn dọc với sự hỗ trợ của AI: viết kịch bản, chia cảnh, dựng hình, lồng tiếng và phụ đề.",
 };
 
 export const CREATOR_SKILLS: SkillCategory[] = [
   {
     title: "Kể chuyện bằng hình",
     skills: [
-      { name: "Kịch bản tập phim ngắn", level: "Thực hành" },
-      { name: "Móc mở đầu, cú lật cuối tập", level: "Thực hành" },
+      { name: "Kịch bản video ngắn", level: "Thực hành" },
+      { name: "Móc mở đầu, cú lật cuối video", level: "Thực hành" },
       { name: "Chia cảnh và thời lượng", level: "Thực hành" },
       { name: "Góc máy, cỡ cảnh", level: "Thực hành" },
     ],
