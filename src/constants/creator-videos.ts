@@ -21,10 +21,4 @@ export const CREATOR_VIDEOS: CreatorVideo[] = [
     image: "/creator/videos/ly-ca-phe.jpg",
     url: "",
   },
-  {
-    title: "Hai trái tim",
-    format: "Hoạt hình vẽ tay",
-    image: "/creator/videos/hai-tim.jpg",
-    url: "",
-  },
 ];
