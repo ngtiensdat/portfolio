@@ -3,7 +3,7 @@
 import { portfolioData } from "@/data/portfolioData";
 import { ArrowUp, Heart } from "lucide-react";
 
-export default function Footer() {
+export default function Footer({ title = portfolioData.personal.title }: { title?: string }) {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -26,7 +26,7 @@ export default function Footer() {
                 {portfolioData.personal.name}
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                {portfolioData.personal.title}
+                {title}
               </p>
             </div>
           </div>
