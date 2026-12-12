@@ -59,7 +59,7 @@ export default function CreatorVideos() {
           <SectionHeading index="01" eyebrow="Sản phẩm" title="Video em đã làm" />
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+        <div className="grid max-w-5xl grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-6">
           {CREATOR_VIDEOS.map((video) => (
             <article key={video.title} className="overflow-hidden rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
               <div className="relative aspect-[9/16] bg-slate-950">
