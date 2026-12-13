@@ -13,12 +13,12 @@ export const CREATOR_VIDEOS: CreatorVideo[] = [
     title: "Cuộc gọi từ 10 năm sau",
     format: "Hoạt hình vẽ tay",
     image: "/creator/videos/cuoc-goi.jpg",
-    url: "",
+    url: "/creator/videos/cuoc-goi.mp4",
   },
   {
     title: "Một ly cà phê mỗi ngày",
     format: "Hoạt hình 3D, ẩn dụ đồ vật",
     image: "/creator/videos/ly-ca-phe.jpg",
-    url: "",
+    url: "/creator/videos/ly-ca-phe.mp4",
   },
 ];
