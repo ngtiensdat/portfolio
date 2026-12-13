@@ -21,4 +21,16 @@ export const CREATOR_VIDEOS: CreatorVideo[] = [
     image: "/creator/videos/ly-ca-phe.jpg",
     url: "/creator/videos/ly-ca-phe.mp4",
   },
+  {
+    title: "Vì sao trời xanh?",
+    format: "Đồ hoạ chuyển động",
+    image: "/creator/videos/troi-xanh.jpg",
+    url: "/creator/videos/troi-xanh.mp4",
+  },
+  {
+    title: "Mỗi ngày tốt hơn 1%",
+    format: "Hoạt hình biểu đồ",
+    image: "/creator/videos/mot-phan-tram.jpg",
+    url: "/creator/videos/mot-phan-tram.mp4",
+  },
 ];
