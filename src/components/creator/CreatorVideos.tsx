@@ -36,7 +36,7 @@ function Player({ video }: { video: CreatorVideo }) {
   }
 
   const poster = (
-    <Image src={video.image} alt={`Khung hình từ video: ${video.title}`} fill sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+    <Image src={video.image} alt={`Khung hình từ video: ${video.title}`} fill sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw" className="object-cover" />
   );
   if (!video.url) return poster;
   return (
@@ -59,7 +59,7 @@ export default function CreatorVideos() {
           <SectionHeading index="01" eyebrow="Sản phẩm" title="Video em đã làm" />
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-6">
           {CREATOR_VIDEOS.map((video) => (
             <article key={video.title} className="overflow-hidden rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
               <div className="relative aspect-[9/16] bg-slate-950">

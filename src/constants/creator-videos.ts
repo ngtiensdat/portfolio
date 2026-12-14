@@ -10,6 +10,12 @@ export interface CreatorVideo {
 
 export const CREATOR_VIDEOS: CreatorVideo[] = [
   {
+    title: "Cô tạp vụ bí ẩn",
+    format: "Phim ngắn AI người thật",
+    image: "/creator/videos/co-tap-vu.jpg",
+    url: "/creator/videos/co-tap-vu.mp4",
+  },
+  {
     title: "Cuộc gọi từ 10 năm sau",
     format: "Hoạt hình vẽ tay",
     image: "/creator/videos/cuoc-goi.jpg",
